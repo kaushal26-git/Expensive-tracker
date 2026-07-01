@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #121212;
+    color: white;
+}
+
+.container{
+    width: 400px;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+      border: 2px solid black;
+    box-shadow: 0px 0px 10px 5px black;
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.balance-box{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.balance-box h2{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#balance-amount{
+    color: #14f479;
+}
+
+.summary{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.income-box,
+.expense-box{
+    flex: 1;
+    padding: 5px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.income-box{
+    background:rgb(21, 220, 21);
+}
+
+.expense-box{
+    background: #3b28e5;
+}
+
+#income-amount{
+    color: black;
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+#expense-amount{
+    color: #ff4d4d;
+ margin-top: 10px;
+    font-size: 30px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input{
+    padding: 12px;
+    border: 2px solid black;
+    outline: none;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: rgb(221, 231, 235);
+    color: black;
+}
+
+form input::placeholder{
+    color: black;
+}
+
+
+form button{
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #0077ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background: #005ce6;
+}
+
+#transaction-list{
+    margin-top: 20px;
+    list-style: none;
+}
+
+#transaction-list li{
+    background: #2b2b2b;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plus{
+    border-right: 5px solid #00ff99;
+}
+
+.minus{
+    border-right: 5px solid #ff4d4d;
+}
+
+.delete-btn{
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* moblie responsive */
+
+@media(max-width:768px){
+    .container{
+        border: 2px solid black;
+    box-shadow: 0px 0px 10px 5px black;
+    }
+}
